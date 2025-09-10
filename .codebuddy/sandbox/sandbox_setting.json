@@ -1,0 +1,20 @@
+{
+  "path": "/Users/frank/Documents/elsfk-web-app",
+  "desc": "这是一个俄罗斯方块前端游戏项目，使用React和原生JavaScript开发，支持键盘和触摸操作",
+  "id": "19f0b263b2d443618a924f5e97e24e99",
+  "data": {
+    "spaceKey": "19f0b263b2d443618a924f5e97e24e99",
+    "connections": {
+      "webIDE": "https://19f0b263b2d443618a924f5e97e24e99.codebuddy.cloudstudio.club",
+      "preview": "https://19f0b263b2d443618a924f5e97e24e99--{port}.codebuddy.cloudstudio.club",
+      "api": "https://19f0b263b2d443618a924f5e97e24e99--api.codebuddy.cloudstudio.club",
+      "pty": "https://19f0b263b2d443618a924f5e97e24e99--pty.codebuddy.cloudstudio.club"
+    }
+  },
+  "config": {
+    "api": "https://19f0b263b2d443618a924f5e97e24e99--api.codebuddy.cloudstudio.club",
+    "pty": "https://19f0b263b2d443618a924f5e97e24e99--pty.codebuddy.cloudstudio.club",
+    "region": "ap-shanghai",
+    "spaceKey": "19f0b263b2d443618a924f5e97e24e99"
+  }
+}
