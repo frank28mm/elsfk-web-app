@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>俄罗斯方块 - Tetris Game</title>
+    <meta name="description" content="经典俄罗斯方块游戏，支持键盘和手机触摸操作">
+    <meta name="keywords" content="俄罗斯方块, Tetris, 游戏, 益智游戏">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #3b82f6;
+            --secondary-color: #1e293b;
+            --accent-color: #f59e0b;
+            --game-bg: #0f172a;
+            --grid-border: #334155;
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            min-height: 100vh;
+            margin: 0;
+        }
+    }
+
+    @layer components {
+        .game-board {
+            background: var(--game-bg);
+            border: 2px solid var(--grid-border);
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+        }
+        
+        .tetris-cell {
+            border: 1px solid var(--grid-border);
+            transition: all 0.1s ease;
+        }
+        
+        .control-btn {
+            @apply bg-[var(--primary-color)] text-white rounded-lg shadow-lg active:scale-95 transition-all duration-150;
+        }
+        
+        .game-info {
+            @apply bg-slate-800 rounded-lg p-4 shadow-lg border border-slate-700;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="utils/tetrisEngine.js"></script>
+    <script type="text/babel" src="components/GameBoard.js"></script>
+    <script type="text/babel" src="components/GameInfo.js"></script>
+    <script type="text/babel" src="components/MobileControls.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
